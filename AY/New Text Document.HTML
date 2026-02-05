@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HOODIE X - المتجر الرسمي</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;700;900&display=swap');
+        body {
+            font-family: 'Cairo', sans-serif;
+        }
+        .scroll-hide::-webkit-scrollbar {
+            display: none;
+        }
+        .scroll-hide {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+    </style>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        brand: {
+                            DEFAULT: '#FF4D00', // لون برتقالي حيوي
+                            dark: '#CC3D00'
+                        },
+                        dark: {
+                            900: '#121212',
+                            800: '#1E1E1E',
+                            700: '#2D2D2D'
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-dark-900 text-white overflow-x-hidden">
+
+    <nav class="fixed w-full z-50 bg-dark-900/90 backdrop-blur-md border-b border-dark-700">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-20">
+                <div class="flex-shrink-0">
+                    <span class="text-3xl font-black text-brand tracking-tighter">HOODIE<span class="text-white">X</span></span>
+                </div>
+                <div class="hidden md:block">
+                    <div class="ml-10 flex items-baseline space-x-4 space-x-reverse">
+                        <a href="#" class="text-white hover:text-brand px-3 py-2 rounded-md text-lg font-bold">الرئيسية</a>
+                        <a href="#collection" class="text-gray-300 hover:text-white px-3 py-2 rounded-md text-lg font-medium">الكولكشن</a>
+                        <a href="#features" class="text-gray-300 hover:text-white px-3 py-2 rounded-md text-lg font-medium">المميزات</a>
+                    </div>
+                </div>
+                <div>
+                    <button class="bg-white text-dark-900 px-6 py-2 rounded-full font-bold hover:bg-gray-200 transition">تسوق الآن</button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <header class="relative h-screen flex items-center justify-center overflow-hidden">
+        <div class="absolute inset-0 z-0">
+            <img src="https://images.unsplash.com/photo-1556905055-8f358a7a47b2?ixlib=rb-4.0.3&auto=format&fit=crop&w=2070&q=80" alt="Hoodie Background" class="w-full h-full object-cover opacity-40">
+            <div class="absolute inset-0 bg-gradient-to-t from-dark-900 via-dark-900/50 to-transparent"></div>
+        </div>
+        
+        <div class="relative z-10 text-center px-4 max-w-4xl mx-auto mt-16">
+            <span class="inline-block py-1 px-3 rounded-full bg-brand/20 text-brand text-sm font-bold mb-4 border border-brand/50">كولكشن الشتاء وصل ❄️</span>
+            <h1 class="text-5xl md:text-8xl font-black mb-6 leading-tight">
+                الشارع <span class="text-transparent bg-clip-text bg-gradient-to-r from-brand to-yellow-500">ستايلك.</span><br>
+                الهودي لعبتنا.
+            </h1>
+            <p class="text-xl text-gray-300 mb-10 max-w-2xl mx-auto">خامات قطن 100%، قصات Oversized مظبوطة، وتصاميم تخليك مميز في أي مكان.</p>
+            <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                <a href="#collection" class="bg-brand text-white px-8 py-4 rounded-full text-xl font-bold hover:bg-brand-dark transition transform hover:scale-105 shadow-lg shadow-brand/25">شوف الكولكشن</a>
+                <a href="#" class="bg-dark-800 border border-dark-700 text-white px-8 py-4 rounded-full text-xl font-bold hover:bg-dark-700 transition">قصتنا</a>
+            </div>
+        </div>
+    </header>
+
+    <div class="bg-brand py-3 overflow-hidden rotate-1 transform">
+        <div class="whitespace-nowrap animate-marquee flex space-x-8 space-x-reverse font-black text-dark-900 text-xl">
+            <span>🔥 خصم 20% لفترة محدودة</span>
+            <span>★</span>
+            <span>شحن مجاني للطلبات فوق 500 ج.م</span>
+            <span>★</span>
+            <span>خامات عالية الجودة</span>
+            <span>★</span>
+            <span>استبدال واسترجاع مجاني</span>
+            <span>★</span>
+            <span>🔥 خصم 20% لفترة محدودة</span>
+            <span>★</span>
+            <span>شحن مجاني للطلبات فوق 500 ج.م</span>
+             <span>★</span>
+            <span>خامات عالية الجودة</span>
+             <span>★</span>
+            <span>استبدال واسترجاع مجاني</span>
+        </div>
+    </div>
+
+    <section id="collection" class="py-24 bg-dark-900">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-end mb-12">
+                <div>
+                    <h2 class="text-4xl font-black text-white mb-2">الأكثر مبيعاً</h2>
+                    <p class="text-gray-400">القطع اللي الناس بتتخطف عليها.</p>
+                </div>
+                <a href="#" class="text-brand font-bold hover:underline">عرض الكل &larr;</a>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+                <div class="group">
+                    <div class="relative overflow-hidden rounded-2xl bg-dark-800 aspect-[3/4]">
+                        <img src="https://images.unsplash.com/photo-1578768079052-aa76e52ff62e?ixlib=rb-4.0.3&auto=format&fit=crop&w=987&q=80" class="w-full h-full object-cover transition duration-500 group-hover:scale-110" alt="Hoodie">
+                        <div class="absolute top-4 right-4 bg-white text-black text-xs font-bold px-2 py-1 rounded">جديد</div>
+                        <button class="absolute bottom-4 left-0 right-0 mx-4 bg-white text-black font-bold py-3 rounded-xl opacity-0 translate-y-4 group-hover:opacity-100 group-hover:translate-y-0 transition duration-300">أضف للسلة</button>
+                    </div>
+                    <div class="mt-4">
+                        <h3 class="text-lg font-bold">Black Ops Hoodie</h3>
+                        <p class="text-gray-400 text-sm">Oversized Fit</p>
+                        <p class="text-brand font-bold mt-1">650 ج.م</p>
+                    </div>
+                </div>
+
+                <div class="group">
+                    <div class="relative overflow-hidden rounded-2xl bg-dark-800 aspect-[3/4]">
+                        <img src="WhatsApp Image 2026-02-02 at 11.22.13 PM.jpeg" class="w-full h-full object-cover transition duration-500 group-hover:scale-110" alt="Hoodie">
+                        <button class="absolute bottom-4 left-0 right-0 mx-4 bg-white text-black font-bold py-3 rounded-xl opacity-0 translate-y-4 group-hover:opacity-100 group-hover:translate-y-0 transition duration-300">أضف للسلة</button>
+                    </div>
+                    <div class="mt-4">
+                        <h3 class="text-lg font-bold">Essential Grey</h3>
+                        <p class="text-gray-400 text-sm">Regular Fit</p>
+                        <p class="text-brand font-bold mt-1">1400 ج.م</p>
+                    </div>
+                </div>
+
+                <div class="group">
+                    <div class="relative overflow-hidden rounded-2xl bg-dark-800 aspect-[3/4]">
+                        <img src="WhatsApp Image 2026-02-02 at 11.22.14 PM123456.jpeg" class="w-full h-full object-cover transition duration-500 group-hover:scale-110" alt="Hoodie">
+                        <div class="absolute top-4 right-4 bg-red-500 text-white text-xs font-bold px-2 py-1 rounded">-20%</div>
+                        <button class="absolute bottom-4 left-0 right-0 mx-4 bg-white text-black font-bold py-3 rounded-xl opacity-0 translate-y-4 group-hover:opacity-100 group-hover:translate-y-0 transition duration-300">أضف للسلة</button>
+                    </div>
+                    <div class="mt-4">
+                        <h3 class="text-lg font-bold">Urban Green</h3>
+                        <p class="text-gray-400 text-sm">Heavyweight</p>
+                        <p class="text-brand font-bold mt-1"><span class="text-gray-500 line-through text-sm ml-2">800</span>640 ج.م</p>
+                    </div>
+                </div>
+
+                <div class="group">
+                    <div class="relative overflow-hidden rounded-2xl bg-dark-800 aspect-[3/4]">
+                        <img src="WhatsApp Image 2026-02-02 at 11.22.14 PM.jpeg" class="w-full h-full object-cover transition duration-500 group-hover:scale-110" alt="Hoodie">
+                         <button class="absolute bottom-4 left-0 right-0 mx-4 bg-white text-black font-bold py-3 rounded-xl opacity-0 translate-y-4 group-hover:opacity-100 group-hover:translate-y-0 transition duration-300">أضف للسلة</button>
+                    </div>
+                    <div class="mt-4">
+                        <h3 class="text-lg font-bold">Neon Graphic</h3>
+                        <p class="text-gray-400 text-sm">Limited Edition</p>
+                        <p class="text-brand font-bold mt-1">750 ج.م</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-10 bg-dark-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="relative rounded-3xl overflow-hidden h-[500px]">
+                <img src="https://images.unsplash.com/photo-1554568218-0f1715e72254?ixlib=rb-4.0.3&auto=format&fit=crop&w=1974&q=80" class="w-full h-full object-cover" alt="Lifestyle">
+                <div class="absolute inset-0 bg-black/60 flex flex-col justify-center items-center text-center p-8">
+                    <h2 class="text-4xl md:text-6xl font-black mb-4">مش مجرد لبس، دي شخصية.</h2>
+                    <p class="text-xl text-gray-300 mb-8 max-w-2xl">جرب الستايل الجديد اللي بيجمع بين الراحة وشكل الـ Streetwear الحقيقي.</p>
+                    <button class="bg-white text-black px-10 py-4 rounded-full font-bold text-lg hover:bg-gray-200 transition">اكتشف الستايل</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="features" class="py-24 bg-dark-900">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-12 text-center">
+                <div class="p-6 border border-dark-700 rounded-2xl bg-dark-800/50">
+                    <div class="text-5xl mb-4">🚚</div>
+                    <h3 class="text-2xl font-bold mb-2">شحن سريع</h3>
+                    <p class="text-gray-400">توصيل لكل المحافظات خلال 2-4 أيام عمل فقط.</p>
+                </div>
+                <div class="p-6 border border-dark-700 rounded-2xl bg-dark-800/50">
+                    <div class="text-5xl mb-4">👕</div>
+                    <h3 class="text-2xl font-bold mb-2">خامات بريميوم</h3>
+                    <p class="text-gray-400">قطن 100% ميلتون مبطن، مابيفرش ولا بيغير لون.</p>
+                </div>
+                <div class="p-6 border border-dark-700 rounded-2xl bg-dark-800/50">
+                    <div class="text-5xl mb-4">↩️</div>
+                    <h3 class="text-2xl font-bold mb-2">ضمان استرجاع</h3>
+                    <p class="text-gray-400">المقاس مش مظبوط؟ رجعه أو بدله مجاناً.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-black py-12 border-t border-dark-700">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+                <div class="col-span-1 md:col-span-2">
+                    <span class="text-2xl font-black text-white">HOODIE<span class="text-brand">X</span></span>
+                    <p class="text-gray-400 mt-4 max-w-sm">أول براند مصري بيقدم كواليتي عالمية بأسعار تناسب الشباب. إحنا مش بس بنبيع هوديز، إحنا بنصنع هوية.</p>
+                </div>
+                <div>
+                    <h4 class="text-white font-bold mb-4">روابط سريعة</h4>
+                    <ul class="space-y-2 text-gray-400">
+                        <li><a href="#" class="hover:text-brand">الرئيسية</a></li>
+                        <li><a href="#" class="hover:text-brand">الكولكشن</a></li>
+                        <li><a href="#" class="hover:text-brand">من نحن</a></li>
+                        <li><a href="#" class="hover:text-brand">اتصل بنا</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-white font-bold mb-4">تواصل معنا</h4>
+                    <ul class="space-y-2 text-gray-400">
+                        <li>Instagram: @HoodieX</li>
+                        <li>Facebook: HoodieX Store</li>
+                        <li>Email: hello@hoodiex.com</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="mt-12 pt-8 border-t border-dark-800 text-center text-gray-500 text-sm">
+                &copy; 2024 HoodieX. جميع الحقوق محفوظة.
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
